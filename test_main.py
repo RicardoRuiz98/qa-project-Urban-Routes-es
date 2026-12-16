@@ -137,8 +137,6 @@ class TestUrbanRoutes:
         routes_page.click_order_taxi()#da click en el boton para ordenar un taxi
         assert routes_page.wait_for_order_modal() is True
 
-
-
     @classmethod
     def teardown_class(cls):
         cls.driver.quit()

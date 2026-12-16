@@ -6,7 +6,6 @@ from selenium.webdriver.common.keys import Keys
 import time
 import data
 
-
 class UrbanRoutesPage:
     from_field = (By.ID, 'from')
     to_field = (By.ID, 'to')
