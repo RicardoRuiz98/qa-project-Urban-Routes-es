@@ -12,7 +12,8 @@ class UrbanRoutesPage:
     #LOCALIZADORES
     #preuba 2
     button_reservar = (By.XPATH, '//button[text()= "Pedir un taxi"]')
-    option_comfort = (By.XPATH, '//div[@class="tcard-title" and text()= "Comfort"]')
+    option_card_comfort = (By.XPATH, '//div[@class="tcard-title" and text()= "Comfort"]')
+    option_comfort = (By.CSS_SELECTOR, ".tcard.active .tcard-title")
 
     #prueba 3
     phone_field=(By.XPATH, '//div[@class="np-text" and text()= "Número de teléfono"]')
@@ -73,7 +74,7 @@ class UrbanRoutesPage:
         WebDriverWait(self.driver, 5).until(expected_conditions.element_to_be_clickable(self.button_reservar)).click()
 
     def click_option_comfort(self):
-        WebDriverWait(self.driver, 5).until(expected_conditions.element_to_be_clickable(self.option_comfort)).click()
+        WebDriverWait(self.driver, 5).until(expected_conditions.element_to_be_clickable(self.option_card_comfort)).click()
 
     def get_option_comfort(self):
         return self.driver.find_element(*self.option_comfort).text
