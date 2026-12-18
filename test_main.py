@@ -138,5 +138,3 @@ class TestUrbanRoutes:
 
     def teardown_method(self):
         self.driver.quit()
-    def teardown_class(cls):
-        cls.driver.quit()
